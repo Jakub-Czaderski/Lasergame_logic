@@ -50,7 +50,7 @@ if IS_MICROPYTHON:
 
         WIFI_SSID = "Wifi"
         WIFI_PASS = "Password"
-        REDIS_HOST = "192.168.68.109"
+        REDIS_HOST = "Mac Adress"
 
         FREE_PINS = [4]
         buttons = [Pin(p, Pin.IN, Pin.PULL_UP) for p in FREE_PINS]
