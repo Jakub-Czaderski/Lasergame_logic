@@ -34,9 +34,9 @@ if IS_MICROPYTHON:
         from machine import Pin, PWM, deepsleep, UART
         from neopixel import NeoPixel
 
-        WIFI_SSID = "Czaderski-Mesh"
-        WIFI_PASS = "Ibanez570!"
-        REDIS_HOST = "192.168.68.109"
+        WIFI_SSID = "Wifi"
+        WIFI_PASS = "Password"
+        REDIS_HOST = "Mac Adress"
 
         uart = UART(1, baudrate=9600, rx=Pin(17), tx=Pin(16))
         off_button = Pin(6, Pin.IN, Pin.PULL_UP)
