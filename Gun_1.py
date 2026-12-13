@@ -48,8 +48,8 @@ if IS_MICROPYTHON:
         import network
         from neopixel import NeoPixel
 
-        WIFI_SSID = "Czaderski-Mesh"
-        WIFI_PASS = "Ibanez570!"
+        WIFI_SSID = "Wifi"
+        WIFI_PASS = "Password"
         REDIS_HOST = "192.168.68.109"
 
         FREE_PINS = [4]
